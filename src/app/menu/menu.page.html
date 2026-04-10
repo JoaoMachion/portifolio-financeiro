@@ -1,0 +1,40 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Menu Principal</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="ion-text-center ion-margin-bottom">
+    <h2>App Financeiro</h2>
+    <p>O que você deseja fazer?</p>
+  </div>
+
+  <ion-list>
+    <ion-item button routerLink="/cadastro" detail="true">
+      <ion-label>
+        <h3>Cadastro</h3>
+        <p>Clientes e Fornecedores</p>
+      </ion-label>
+    </ion-item>
+
+    <ion-item button routerLink="/pagar" detail="true">
+      <ion-label color="warning">
+        <h3>Contas a Pagar</h3>
+        <p>Lançar despesas</p>
+      </ion-label>
+    </ion-item>
+
+    <ion-item button routerLink="/receber" detail="true">
+      <ion-label color="success">
+        <h3>Contas a Receber</h3>
+        <p>Lançar receitas</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+
+  <ion-button expand="block" fill="clear" color="medium" class="ion-margin-top" routerLink="/login">
+    Sair do Sistema
+  </ion-button>
+
+</ion-content>
